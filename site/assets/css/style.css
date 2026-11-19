@@ -79,6 +79,7 @@ html.lenis body {
   --dim: #8f8c98;
 
   --c-tools: #ffb84c;
+  --c-games: #5cc8ff;
   --c-cynic: #ff5c7a;
   --c-ai: #3ee6a4;
   --c-vibe: #a493ff;
@@ -111,10 +112,12 @@ html.lenis body {
 }
 /* Each wing owns its colour; the html attribute only drives the nav and the backdrop. */
 [data-wing="tools"] { --accent: var(--c-tools); }
+[data-wing="games"] { --accent: var(--c-games); }
 [data-wing="cynic"] { --accent: var(--c-cynic); }
 [data-wing="ai"] { --accent: var(--c-ai); }
 [data-wing="vibe"] { --accent: var(--c-vibe); }
 .nav { --accent: var(--c-tools); transition: --accent .6s; }
+html[data-active="games"] .nav { --accent: var(--c-games); }
 html[data-active="cynic"] .nav { --accent: var(--c-cynic); }
 html[data-active="ai"] .nav { --accent: var(--c-ai); }
 html[data-active="vibe"] .nav { --accent: var(--c-vibe); }
@@ -386,7 +389,7 @@ button { font: inherit; color: inherit; }
   text-wrap: balance;
 }
 @media (min-width: 640px) { .intro-text bdi, .wi-name bdi, .hl { white-space: nowrap; } }
-.wing-index { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap); margin-top: 48px; }
+.wing-index { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap); margin-top: 48px; }
 .wi {
   display: flex;
   align-items: center;
@@ -841,6 +844,36 @@ html.flip-on .grid:has(.card:hover) .card:not(:hover) .face { opacity: .62; }
 .siren.s1 { background: #ff3b5c; inset-inline-start: 6%; top: 4%; }
 .siren.s2 { background: #3b6bff; inset-inline-end: 6%; bottom: -6%; animation-delay: -.85s; }
 @keyframes siren { from { opacity: .12; } to { opacity: .45; } }
+
+/* Orbitap: a ship circling a planet whose time is running out, the next planet waiting above */
+@property --o-t { syntax: '<percentage>'; inherits: false; initial-value: 72%; }
+.orbit { position: relative; width: 220px; height: 160px; }
+.o-ring { position: absolute; left: 40px; top: 46px; width: 104px; height: 104px; border-radius: 50%; border: 1.5px solid rgb(143 227 255 / .35); }
+.o-timer {
+  position: absolute; left: 32px; top: 38px; width: 120px; height: 120px; border-radius: 50%;
+  background: conic-gradient(#f0b95a var(--o-t), transparent 0);
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 3px), #000 calc(100% - 2.5px));
+  mask: radial-gradient(farthest-side, transparent calc(100% - 3px), #000 calc(100% - 2.5px));
+  opacity: .9;
+  animation: o-time 6.4s linear infinite;
+}
+.o-planet { position: absolute; left: 66px; top: 72px; width: 52px; height: 52px; border-radius: 50%; background: radial-gradient(circle at 35% 32%, #ffe2a0, #f0b95a 50%, #8c5a1c); box-shadow: 0 0 36px rgb(240 185 90 / .35); }
+.o-arm { position: absolute; left: 92px; top: 98px; width: 0; height: 0; animation: o-spin 3.2s linear infinite; }
+.o-ship { position: absolute; left: 45px; top: -9px; width: 14px; height: 18px; background: #f4fbff; clip-path: polygon(50% 100%, 0 0, 50% 28%, 100% 0); filter: drop-shadow(0 0 6px rgb(170 240 255 / .9)); }
+/* the trail behind the ship: an arc of the ring, turning with it (the ship sits at 90deg, moving clockwise) */
+.o-trail {
+  position: absolute; left: 39px; top: 45px; width: 106px; height: 106px; border-radius: 50%;
+  background: conic-gradient(transparent 0deg 22deg, rgb(160 235 255 / 0) 22deg, rgb(160 235 255 / .85) 86deg, transparent 88deg);
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 3.5px), #000 calc(100% - 3px));
+  mask: radial-gradient(farthest-side, transparent calc(100% - 3.5px), #000 calc(100% - 3px));
+  animation: o-spin 3.2s linear infinite;
+}
+.o-next { position: absolute; right: 18px; top: 10px; width: 30px; height: 30px; border-radius: 50%; background: radial-gradient(circle at 35% 32%, #c4f2ff, #5cc8ff 50%, #1d4f7a); box-shadow: 0 0 22px rgb(92 200 255 / .35); }
+.o-next::after { content: ''; position: absolute; inset: -14px; border-radius: 50%; border: 1.5px dashed rgb(143 227 255 / .4); }
+.o-gold { position: absolute; right: 70px; top: 52px; width: 7px; height: 7px; border-radius: 50%; background: #fff6dc; box-shadow: 0 0 10px 4px rgb(255 200 100 / .45); animation: o-bob 2.2s ease-in-out infinite alternate; }
+@keyframes o-spin { to { transform: rotate(360deg); } }
+@keyframes o-time { from { --o-t: 100%; } to { --o-t: 8%; } }
+@keyframes o-bob { to { translate: 0 -4px; } }
 
 /* biTime: a phone, cropped through its own white space */
 .viz-phone { align-items: start; padding-top: 16px; }

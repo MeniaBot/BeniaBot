@@ -40,6 +40,7 @@ function start() {
   // Wing accents, matching --c-tools / --c-cynic / --c-ai / --c-vibe in style.css.
   const ACCENTS = {
     tools: [1.0, 0.68, 0.28],
+    games: [0.36, 0.78, 1.0],
     cynic: [1.0, 0.36, 0.48],
     ai: [0.24, 0.9, 0.64],
     vibe: [0.64, 0.57, 1.0]
