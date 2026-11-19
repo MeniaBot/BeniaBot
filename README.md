@@ -2,9 +2,11 @@
 
 # 🛠️ BeniaBot
 
-**כלים לווינדוס | אתרים ודפי נחיתה | עברית מלאה | Offline-First**
+**כלים לווינדוס | אתרים ודפי נחיתה | משחקים | עברית מלאה | עובד בלי אינטרנט**
 
 > אם זה דורש חיבור לרשת, התקנות מסובכות או ממשק באנגלית – זה כנראה לא פה.
+
+🌐 **[לדף הנחיתה](https://beniabot.github.io/BeniaBot/)**
 
 ---
 
@@ -12,13 +14,23 @@
 
 נכתבו מאפס, בפרפקציוניזם קפדני ובלי פשרות:
 
-* **[אולפן הכתוביות](https://github.com/BeniaBot/subtitle-studio)** – עורך כתוביות מלא לווינדוס. 0 התקנות, 0 אינטרנט, עברית נקייה.
-* **[Csharf](https://github.com/BeniaBot/Csharf)** – כלי טוויקים ותחזוקה ל-Windows בקובץ יחיד.
+* **[Subtext · אולפן הכתוביות](https://github.com/BeniaBot/subtitle-studio)** – כתוביות לסרטים: לכתוב, לתמלל, לתרגם ולהטמיע. בלי התקנה, עובד גם בלי אינטרנט, עברית נקייה.
+* **[Csharf](https://github.com/BeniaBot/Csharf)** – כלי טוויקים ותחזוקה ל-Windows בקובץ יחיד, עם ממשק גרפי או בקונסולה.
 * **[טיקניק](https://github.com/BeniaBot/tiknick)** – ניהול ומעקב אחר ניקים בפורומים (הכול נשמר מקומית במחשב).
 * **[חנות אפליקציות אופליין](https://github.com/BeniaBot/winapps-offline)** – קטלוג מתקינים מלאים למחשב מנותק · [לקטלוג](https://beniabot.github.io/winapps-offline/)
 * **[שיבוץ חדרים לפנימייה](https://github.com/BeniaBot/wolf-sheep-cabbage)** – 150 בחורים, עשרות חדרים, וכללים של מי לא ישן עם מי. לחיצה אחת משבצת את כולם ומדפיסה את דף הקומה · [לתוכנה](https://beniabot.github.io/wolf-sheep-cabbage/)
 
 בונה גם אתרים ודפי נחיתה. רובם ללקוחות, ולכן לא כאן.
+
+---
+
+### 🎮 משחקים
+
+כל אחד מהם קובץ HTML אחד. בלי התקנה, ועובד גם בלי אינטרנט.
+
+* **[מסע בתוך שבב](https://github.com/BeniaBot/silicon-voyage)** – טיסה בזמן אמת מלוח מעגל אל תוך השבב, ועד האטומים של טרנזיסטור אחד. הכול נבנה מקוד, בפחות מ-100 קילובייט · [לטוס](https://beniabot.github.io/silicon-voyage/)
+* **[טירת הצללים](https://github.com/BeniaBot/tirat-hatzlalim)** – משחק אימה שלם בקובץ HTML אחד. כל אחד מביא את הגרסה שלו, וכל ציור באולם הוא גרסה אחרת · [לשחק](https://beniabot.github.io/tirat-hatzlalim/)
+* **[קפיצת מסלול](https://github.com/BeniaBot/orbitap)** – משחק לחיצה אחת בחלל. נוצר מהנחיה אחת לקלוד, "תפתיע אותי", בלי שום הכוונה או תיקון של אדם · [לשחק](https://beniabot.github.io/orbitap/)
 
 ---
 
@@ -29,6 +41,7 @@
 * **[not-free](https://github.com/BeniaBot/not-free)** – עוקף סינון שלא עוקף כלום.
 * **[2049](https://github.com/BeniaBot/2049)** – המשחק המוכר, בתוספת מקשי עזרה נסתרים · [לשחק](https://beniabot.github.io/2049/)
 * **[חוסמים או מפנים](https://github.com/BeniaBot/hosmim-o-mefanim)** – סימולטור הפגנות דו-צדדי בתלת-ממד (גרסה נגזרת; הקרדיט המלא ליוצר המקורי במאגר).
+* **[זמן־ביט](https://github.com/BeniaBot/time-bit)** – העברת זמן בלחיצה אחת. יש לך זמן פנוי? יש מי שאין לו. מיידית, סופית ובלתי הפיכה · [לנסות](https://beniabot.github.io/time-bit/)
 
 ---
 
@@ -67,9 +80,11 @@
 
 # 🛠️ BeniaBot
 
-**Windows tools | Websites & landing pages | Hebrew-first | Offline-first**
+**Windows tools | Websites & landing pages | Games | Hebrew-first | Works offline**
 
 > If it needs a network connection, a complicated setup, or an English-only interface – it's probably not here.
+
+🌐 **[Landing page](https://beniabot.github.io/BeniaBot/?lang=en)**
 
 ---
 
@@ -77,13 +92,23 @@
 
 Written from scratch, with stubborn perfectionism and no compromises:
 
-* **[Subtitle Studio](https://github.com/BeniaBot/subtitle-studio)** – a full subtitle editor for Windows. Zero installs, zero internet, proper Hebrew.
-* **[Csharf](https://github.com/BeniaBot/Csharf)** – Windows tweaking and maintenance in a single file.
+* **[Subtext](https://github.com/BeniaBot/subtitle-studio)** – subtitles for videos: write, transcribe, translate and burn in. No install, works offline too, proper Hebrew.
+* **[Csharf](https://github.com/BeniaBot/Csharf)** – Windows tweaking and maintenance in a single file, with a graphical interface or a console.
 * **[Tik-Nick](https://github.com/BeniaBot/tiknick)** – tracking forum usernames (everything stays on your own machine).
 * **[Offline App Store](https://github.com/BeniaBot/winapps-offline)** – a catalog of full installers for disconnected machines · [catalog](https://beniabot.github.io/winapps-offline/)
 * **[Dorm Room Planner](https://github.com/BeniaBot/wolf-sheep-cabbage)** – 150 boys, dozens of rooms, and rules about who must not share one. One click seats everyone and prints the floor sheet · [open it](https://beniabot.github.io/wolf-sheep-cabbage/)
 
 I also build websites and landing pages. Most are client work, so they are not here.
+
+---
+
+### 🎮 Games
+
+Each one is a single HTML file. No install, and it works offline too.
+
+* **[Silicon Voyage](https://github.com/BeniaBot/silicon-voyage)** – a real-time flight from a circuit board into the chip, down to the atoms of a single transistor. All built from code, in under 100 KB · [fly](https://beniabot.github.io/silicon-voyage/)
+* **[Castle of Shadows](https://github.com/BeniaBot/tirat-hatzlalim)** – a complete horror game in a single HTML file. Everyone brings their own version, and every painting in the hall is a different one · [play](https://beniabot.github.io/tirat-hatzlalim/)
+* **[Orbitap](https://github.com/BeniaBot/orbitap)** – a one-button space game. Made from a single prompt to Claude, "surprise me", with no human direction or corrections · [play](https://beniabot.github.io/orbitap/)
 
 ---
 
@@ -94,6 +119,7 @@ Cynicism is a standard component of the average Bnei Brak resident. If it doesn'
 * **[not-free](https://github.com/BeniaBot/not-free)** – a filter-bypass tool that bypasses nothing.
 * **[2049](https://github.com/BeniaBot/2049)** – the game you know, plus hidden helper keys · [play](https://beniabot.github.io/2049/)
 * **[Hosmim o Mefanim](https://github.com/BeniaBot/hosmim-o-mefanim)** – a two-sided 3D protest simulator (derivative work; full credit to the original author in the repo).
+* **[biTime](https://github.com/BeniaBot/time-bit)** – transfer time in one tap. Got spare time? Someone doesn't. Instant, final and irreversible · [try it](https://beniabot.github.io/time-bit/)
 
 ---
 
